@@ -1,0 +1,5 @@
+.DS_Store
+*.vcd
+*.vvp
+__pycache__/
+*.log

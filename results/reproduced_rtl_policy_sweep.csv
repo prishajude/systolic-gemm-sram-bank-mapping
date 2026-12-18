@@ -1,0 +1,12 @@
+PERF_SUMMARY,policy=0,M=8,K=8,N=8,requests=128,responses=128,cycles=17,latency_avg=5.000000,latency_max=9,overflow_cycles=0
+PERF_SUMMARY,policy=1,M=8,K=8,N=8,requests=128,responses=128,cycles=21,latency_avg=7.250000,latency_max=14,overflow_cycles=0
+PERF_SUMMARY,policy=2,M=8,K=8,N=8,requests=128,responses=128,cycles=20,latency_avg=6.500000,latency_max=12,overflow_cycles=0
+PERF_SUMMARY,policy=3,M=8,K=8,N=8,requests=128,responses=128,cycles=17,latency_avg=5.000000,latency_max=9,overflow_cycles=0
+PERF_SUMMARY,policy=0,M=10,K=8,N=10,requests=160,responses=160,cycles=21,latency_avg=6.000000,latency_max=11,overflow_cycles=0
+PERF_SUMMARY,policy=1,M=10,K=8,N=10,requests=160,responses=160,cycles=30,latency_avg=9.100000,latency_max=20,overflow_cycles=0
+PERF_SUMMARY,policy=2,M=10,K=8,N=10,requests=160,responses=160,cycles=27,latency_avg=7.800000,latency_max=17,overflow_cycles=0
+PERF_SUMMARY,policy=3,M=10,K=8,N=10,requests=160,responses=160,cycles=21,latency_avg=6.000000,latency_max=11,overflow_cycles=0
+PERF_SUMMARY,policy=0,M=13,K=7,N=11,requests=168,responses=168,cycles=23,latency_avg=6.255952,latency_max=12,overflow_cycles=0
+PERF_SUMMARY,policy=1,M=13,K=7,N=11,requests=168,responses=168,cycles=29,latency_avg=8.946429,latency_max=23,overflow_cycles=0
+PERF_SUMMARY,policy=2,M=13,K=7,N=11,requests=168,responses=168,cycles=30,latency_avg=7.571429,latency_max=19,overflow_cycles=0
+PERF_SUMMARY,policy=3,M=13,K=7,N=11,requests=168,responses=168,cycles=23,latency_avg=6.255952,latency_max=12,overflow_cycles=0
